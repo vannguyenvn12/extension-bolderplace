@@ -1,0 +1,4 @@
+/* Tailwind utilities for the content script */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
